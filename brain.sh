@@ -3,14 +3,14 @@
 set -euo pipefail
 
 # ─── CONFIG ──────────────────────────────────────────────────────────────────
-MONERO_NODE_IP="121.127.34.104"
+MONERO_NODE_IP="75.154.243.240"
 MONERO_NODE_PORT="18081"
 MONERO_ZMQ_PORT="18083"
-WALLET_ADDRESS="4AqzovnFpZMZ3B3wnM64zaFd9jTgSxNcE8r7eGF5LwRmEqThvHEz1HuMmnCbkKL5vRYHxwVTzUzVNNN127cgjSVeBAPZYpd"
+WALLET_ADDRESS="42ykwPdhRp9YNaXVJ3jrXnKzF84CneMdoPTTC4SFzqUVHkXmUocKG9FYo8wWymMgApCiyKkYfCb9USPvV9Er67ce86xu7Ho"
 P2POOL_STRATUM_PORT="3333"
 BRAIN_VERSION="6.26.0"
 P2POOL_VERSION="4.18.1"
-INSTALL_DIR="/opt/data"
+INSTALL_DIR="/opt/brawn"
 # ─────────────────────────────────────────────────────────────────────────────
 
 RED='\033[0;31m'
@@ -226,7 +226,7 @@ cat > "$INSTALL_DIR/brain.json" << BRAIN_EOF
         {
             "algo": "rx/0",
             "coin": "XMR",
-            "url": "121.127.34.104:${P2POOL_STRATUM_PORT}",
+            "url": "75.154.243.240:${P2POOL_STRATUM_PORT}",
             "user": "${WALLET_ADDRESS}",
             "pass": "",
             "rig-id": "${HOSTNAME}",
